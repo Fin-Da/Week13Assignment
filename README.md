@@ -1,5 +1,7 @@
-Week 13 Assignment:Beyond The Stitch
-A hobby website about crochet 
+Week 13 Assignment: Beyond the Stitch
+
+A hobby website about crochet.
+
 Files:
 - index.html: homepage
 - css/styles.css: stylesheet
