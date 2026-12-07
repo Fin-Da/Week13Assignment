@@ -1,4 +1,3 @@
-
 body {
   font-family: Arial, sans-serif;
   background-color: #fbf5ee;
@@ -54,3 +53,84 @@ footer {
   text-align: center;
   padding: 10px;
 }
+
+/* ----- New for Part 2 ----- */
+
+/* Shows which page you're on */
+nav a.current {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Visible outline when using the keyboard (Tab key) */
+nav a:focus,
+main a:focus {
+  outline: 3px solid #9c4a5e;
+  outline-offset: 2px;
+}
+
+/* Links inside the page content */
+main a {
+  color: #7a2e45;
+}
+
+/* Images */
+figure {
+  margin: 20px 0;
+}
+
+main img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+figcaption {
+  font-size: 14px;
+  margin-top: 6px;
+  font-style: italic;
+}
+
+/* Lists */
+main ul,
+main ol {
+  padding-left: 24px;
+}
+
+main li {
+  margin-bottom: 8px;
+}
+
+/* ----- Tablet (768px and smaller) ----- */
+@media (max-width: 768px) {
+  main {
+    padding: 16px;
+  }
+
+  nav a {
+    font-size: 17px;
+  }
+}
+
+/* ----- Phone (480px and smaller) ----- */
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 26px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 6px 8px;
+    font-size: 16px;
+  }
+
+  main {
+    padding: 12px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
+
